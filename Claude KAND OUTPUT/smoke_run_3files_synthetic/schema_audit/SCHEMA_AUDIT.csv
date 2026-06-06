@@ -1,0 +1,4 @@
+ticker,file_path,file_size_bytes,status,skip_reason,rows_raw,rows_session,bad_ohlc_rows,dup_ts_rows,neg_vol_rows,date_start,date_end,n_days,has_symbol_col,tz_aware,columns_raw
+SYNTHA,/tmp/synthetic_parquet/SYNTHA.parquet,25808525,ok,,610350,610350,0,0,0,2018-01-01 09:30:00,2023-12-29 15:59:00,1565,False,False,"datetime,open,high,low,close,volume"
+SYNTHB,/tmp/synthetic_parquet/SYNTHB.parquet,25808416,ok,,610350,610350,0,0,0,2018-01-01 09:30:00,2023-12-29 15:59:00,1565,False,False,"Datetime,Open,High,Low,Close,Volume"
+SYNTHC,/tmp/synthetic_parquet/SYNTHC.parquet,25810836,ok,,610350,610350,0,0,0,2018-01-01 09:30:00,2023-12-29 15:59:00,1565,True,False,"o,h,l,c,v,symbol"

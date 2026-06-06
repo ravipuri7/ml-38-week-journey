@@ -1,0 +1,41 @@
+{
+  "_comment": "Patched local config for the GOLA large-universe runner. Edit the three paths for your machine. The runner CLI flags override these.",
+  "PARQUET_DIR": "E:\\US Data Parquet\\stock\\full\\1min\\adj_splitdiv",
+  "CODE_ROOT": "C:\\Users\\ravin\\OneDrive\\Desktop\\00_Best_Ever_QullaBEE\\QullaBEE Revisited\\Claude KAND",
+  "OUTPUT_ROOT": "C:\\Users\\ravin\\OneDrive\\Desktop\\00_Best_Ever_QullaBEE\\QullaBEE Revisited\\Claude KAND OUTPUT",
+
+  "START_INDEX": 0,
+  "END_INDEX": 100,
+  "SORT": "name",
+  "SESSION": "rth",
+  "ENGINE_START": "2020-01-01",
+  "WARMUP": "2018-01-01",
+  "WORKERS": 4,
+
+  "ENGINE_CONSTANTS": {
+    "DMI_LEN": 14,
+    "ADX_LEN": 5,
+    "DI_THRESH": 20.0,
+    "SAMPLE_MIN": 5,
+    "MAX_SCAN_DAYS": 180
+  },
+
+  "FINAL_CANDIDATE": {
+    "daily_size_mode": "REL_MAX",
+    "daily_exit_rule": "shadow_bull_orange_5m",
+    "weekly_core_policy": "weekly_detour_60m_PDI20__normal_orange",
+    "core_mult": 15
+  },
+  "WEEKLY_IMPROVEMENT_CANDIDATE": {
+    "daily_size_mode": "REL_MAX",
+    "daily_exit_rule": "shadow_orange_after_prev_bull_5m",
+    "weekly_core_policy": "weekly_detour_15m_B1_OR_SLOPE__normal_orange",
+    "core_mult": 15
+  },
+  "SAFER_DAILY_CANDIDATE": {
+    "daily_size_mode": "REL_HOT",
+    "daily_exit_rule": "shadow_orange_after_prev_bull_5m",
+    "weekly_core_policy": "weekly_detour_60m_PDI20__normal_orange",
+    "core_mult": 15
+  }
+}

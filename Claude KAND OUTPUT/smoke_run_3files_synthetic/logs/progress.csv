@@ -1,0 +1,4 @@
+timestamp,ticker,file_path,status,stage,rows_read,date_start,date_end,daily_events_count,weekly_core_events_count,combined_trades_count,elapsed_seconds,error_message
+2026-06-06T10:45:37.330063,SYNTHA,/tmp/synthetic_parquet/SYNTHA.parquet,ok,full,610350,2018-01-01 09:30:00,2023-12-29 15:59:00,948,17,965,21.5,
+2026-06-06T10:45:58.381659,SYNTHB,/tmp/synthetic_parquet/SYNTHB.parquet,ok,full,610350,2018-01-01 09:30:00,2023-12-29 15:59:00,1324,24,1348,21.05,
+2026-06-06T10:46:20.953544,SYNTHC,/tmp/synthetic_parquet/SYNTHC.parquet,ok,full,610350,2018-01-01 09:30:00,2023-12-29 15:59:00,1352,72,1424,22.57,

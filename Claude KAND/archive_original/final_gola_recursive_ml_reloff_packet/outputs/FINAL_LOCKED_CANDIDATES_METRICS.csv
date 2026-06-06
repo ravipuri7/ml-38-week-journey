@@ -1,0 +1,3 @@
+version_name,daily_booster,weekly_core,core_mult,Daily Rel/Off,Weekly Rel/Off,Monthly Rel/Off,AvgR,PF,SQN_down,MaxDD_R,Calmar_R,Sharpe,Sortino
+Final Watch candidate + weekly detour 60m PDI20 core,Watch = REL_MAX + shadow_bull_orange_5m,weekly_detour_60m_PDI20__normal_orange,15,0.896298,0.5647,2.328137,10.011592,3.778976,18.969697,291.585909,20.25763,2.714225,18.969697
+Weekly-improvement candidate B + weekly detour 15m B1_OR_SLOPE core,Candidate B = REL_MAX + shadow_orange_after_prev_bull_5m,weekly_detour_15m_B1_OR_SLOPE__normal_orange,15,0.783202,0.689387,1.703271,5.484635,3.046681,15.297913,201.348374,17.623976,2.638038,15.297913

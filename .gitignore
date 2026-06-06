@@ -1,0 +1,7 @@
+# Bulky / regenerable run artifacts
+**/_ticker_cache/
+**/*.parquet
+**/synthetic_parquet/
+*.joblib
+__pycache__/
+*.pyc

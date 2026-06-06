@@ -1,0 +1,109 @@
+{
+  "model_type": "FINAL_deployment_all_symbols",
+  "trained_on_all_symbols": true,
+  "feature_columns": [
+    "risk_lsf1",
+    "range_ratio_sofar",
+    "close_loc",
+    "vol_pace_ratio",
+    "shadow_adx_slope",
+    "shadow_di_spread",
+    "shadow_adx",
+    "shadow_pdi",
+    "shadow_mdi",
+    "fuel_count",
+    "core_fuel_count",
+    "structure_count",
+    "close_loc_x_range",
+    "close_loc_x_fuel",
+    "range_exp_1p2",
+    "range_exp_1p5",
+    "range_exp_2p0",
+    "close_top30",
+    "close_top20",
+    "align2h_ha_norm",
+    "align2h_ha",
+    "break10",
+    "break20",
+    "normal_align",
+    "vol_pace_1p2",
+    "vol_pace_1p5",
+    "gap_pct",
+    "time_frac",
+    "prior_atr_pct",
+    "prior_range_pct",
+    "h2_di_spread",
+    "h2_adx_slope",
+    "h2_adx",
+    "h2_wt_diff",
+    "h2_rsi14",
+    "h2_occ",
+    "h2_cci20"
+  ],
+  "abs_cutoffs": {
+    "MONSTER_CUT": 0.6774892746147766,
+    "REAL_CUT": 0.5684842413859256,
+    "TINY_HIGH": 0.5033862514893512,
+    "TINY_MED": 0.3691943210848943,
+    "REAL_LOW": 0.42266184956666786
+  },
+  "size_presets": {
+    "FLAT": {
+      "Tiny risk high": 1.0,
+      "Normal/base": 1.0,
+      "Real FE high": 1.0,
+      "Monster FE high": 1.0
+    },
+    "REL_HOT": {
+      "Tiny risk high": 0.0,
+      "Normal/base": 0.25,
+      "Real FE high": 5.0,
+      "Monster FE high": 12.0
+    },
+    "REL_MAX": {
+      "Tiny risk high": 0.0,
+      "Normal/base": 0.0,
+      "Real FE high": 6.0,
+      "Monster FE high": 15.0
+    },
+    "REL_SAFE": {
+      "Tiny risk high": 0.0,
+      "Normal/base": 0.5,
+      "Real FE high": 3.0,
+      "Monster FE high": 6.0
+    },
+    "CURRENT": {
+      "Tiny risk high": 0.25,
+      "Normal/base": 1.0,
+      "Real FE high": 3.0,
+      "Monster FE high": 5.0
+    },
+    "RA": {
+      "Tiny risk high": 0.0,
+      "Normal/base": 0.75,
+      "Real FE high": 3.5,
+      "Monster FE high": 7.0
+    },
+    "S": {
+      "Tiny risk high": 0.0,
+      "Normal/base": 1.25,
+      "Real FE high": 4.0,
+      "Monster FE high": 8.0
+    }
+  },
+  "n_symbols": 3,
+  "n_candidates": 139,
+  "engine": {
+    "DMI_LEN": 14,
+    "ADX_LEN": 5,
+    "DI_THRESH": 20.0,
+    "SAMPLE_MIN": 5,
+    "MAX_SCAN_DAYS": 180,
+    "START": "2020-01-01 00:00:00",
+    "WARM": "2018-01-01 00:00:00",
+    "SESSION": "rth",
+    "SESSION_START": "09:30",
+    "SESSION_END": "16:00"
+  },
+  "notes": "No training happens in deployment scoring. Load these artifacts only."
+}

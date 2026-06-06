@@ -1,0 +1,18 @@
+{
+  "PARQUET_DIR": "E:\\US Data Parquet\\stock\\full\\1min\\adj_splitdiv",
+  "OUTPUT_ROOT": "C:\\Users\\ravin\\OneDrive\\Desktop\\00_Best_Ever_QullaBEE\\New ML Run",
+  "MODEL_DIR": "C:\\Users\\ravin\\OneDrive\\Desktop\\00_Best_Ever_QullaBEE\\New ML Run\\PreFork_ShadowOrange_EntryML_NoLookahead\\frozen_models_FINAL",
+  "INPUT_CSV": "C:\\Users\\ravin\\Documents\\US Data Parquet Outputs\\US MTF Regimes\\regimes\\Regime_TRIAL_TEST.csv",
+  "FINAL_CANDIDATE": {
+    "daily_size_mode": "REL_MAX",
+    "daily_exit_rule": "shadow_bull_orange_5m",
+    "weekly_core_policy": "weekly_detour_60m_PDI20__normal_orange",
+    "core_mult": 15
+  },
+  "WEEKLY_IMPROVEMENT_CANDIDATE": {
+    "daily_size_mode": "REL_MAX",
+    "daily_exit_rule": "shadow_orange_after_prev_bull_5m",
+    "weekly_core_policy": "weekly_detour_15m_B1_OR_SLOPE__normal_orange",
+    "core_mult": 15
+  }
+}

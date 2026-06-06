@@ -1,0 +1,45 @@
+# Weekly Detour Intraday Shadow Normal-Only v1
+
+Symbols: ['AAOI', 'AAPL', 'ACB', 'ACLS', 'AMD', 'BULL', 'COKE', 'DNTH', 'GLOW', 'GOOG', 'INTC', 'MARA', 'NTAP', 'OKLO', 'TSLA']
+
+Clean detour: daily booster untouched; weekly campaign core entries from developing weekly shadow sampled at 5/15/30/60m; normal weekly-orange exit only.
+
+## Top guarded rows
+
+| candidate                    | core_policy                                  |   core_mult |   Daily_RelOff_All |   Weekly_RelOff |   Monthly_RelOff |     AvgR |      PF |   SQN_down |   MaxDD_R |   Calmar_R |   Sharpe |   Sortino |   Objective |
+|:-----------------------------|:---------------------------------------------|------------:|-------------------:|----------------:|-----------------:|---------:|--------:|-----------:|----------:|-----------:|---------:|----------:|------------:|
+| Watch_REL_MAX_bullorange     | weekly_detour_60m_PDI20__normal_orange       |          15 |           0.896298 |        0.5647   |          2.32814 | 10.0116  | 3.77898 |    18.9697 |   291.586 |    20.2576 |  2.71423 |   18.9697 |     5.58467 |
+| Watch_REL_MAX_bullorange     | weekly_detour_30m_PDI20__normal_orange       |          15 |           0.896298 |        0.56067  |          2.31109 |  9.98336 | 3.78572 |    19.0036 |   291.586 |    20.2005 |  2.70922 |   19.0036 |     5.55925 |
+| Watch_REL_MAX_bullorange     | weekly_detour_15m_PDI20__normal_orange       |          15 |           0.896298 |        0.565572 |          2.357   |  9.78762 | 3.66221 |    17.8369 |   285.534 |    20.2242 |  2.63635 |   17.8369 |     5.55907 |
+| Watch_REL_MAX_bullorange     | weekly_detour_5m_PDI20__normal_orange        |          15 |           0.896298 |        0.558567 |          2.33613 |  9.80851 | 3.64526 |    17.5043 |   296.834 |    19.4958 |  2.66044 |   17.5043 |     5.50406 |
+| Candidate_B_REL_MAX_prevbull | weekly_detour_60m_PDI20__normal_orange       |          15 |           0.783202 |        0.570131 |          2.33324 |  8.68832 | 3.58948 |    18.4356 |   291.586 |    19.9638 |  2.67175 |   18.4356 |     5.46355 |
+| Candidate_B_REL_MAX_prevbull | weekly_detour_15m_PDI20__normal_orange       |          15 |           0.783202 |        0.571003 |          2.36211 |  8.49109 | 3.48256 |    17.3467 |   285.534 |    19.9242 |  2.59435 |   17.3467 |     5.44015 |
+| Candidate_B_REL_MAX_prevbull | weekly_detour_30m_PDI20__normal_orange       |          15 |           0.783202 |        0.566101 |          2.3162  |  8.66345 | 3.59491 |    18.4654 |   291.586 |    19.9067 |  2.66672 |   18.4654 |     5.43792 |
+| Candidate_B_REL_MAX_prevbull | weekly_detour_5m_PDI20__normal_orange        |          15 |           0.783202 |        0.563997 |          2.34124 |  8.50948 | 3.46795 |    17.0327 |   296.834 |    19.2072 |  2.61809 |   17.0327 |     5.38607 |
+| Watch_REL_MAX_bullorange     | weekly_detour_15m_B1_OR_SLOPE__normal_orange |          15 |           0.896298 |        0.683956 |          1.69817 |  6.40957 | 3.25539 |    16.0826 |   201.348 |    18.0494 |  2.70687 |   16.0826 |     5.10849 |
+| Watch_REL_MAX_bullorange     | weekly_detour_30m_B1_OR_SLOPE__normal_orange |          15 |           0.896298 |        0.677628 |          1.6816  |  6.5449  | 3.30715 |    16.4309 |   200.92  |    18.4698 |  2.74362 |   16.4309 |     5.09351 |
+| Watch_REL_MAX_bullorange     | weekly_detour_60m_PDI20__normal_orange       |          12 |           0.896298 |        0.516102 |          1.93756 |  8.83768 | 3.71139 |    19.305  |   241.341 |    21.6052 |  2.75746 |   19.305  |     5.08936 |
+| Watch_REL_MAX_bullorange     | weekly_detour_30m_PDI20__normal_orange       |          12 |           0.896298 |        0.512878 |          1.92392 |  8.81509 | 3.71703 |    19.3312 |   241.341 |    21.55   |  2.75269 |   19.3312 |     5.06898 |
+| Watch_REL_MAX_bullorange     | weekly_detour_15m_PDI20__normal_orange       |          12 |           0.896298 |        0.516799 |          1.96065 |  8.6585  | 3.6091  |    18.2937 |   236.499 |    21.6006 |  2.68667 |   18.2937 |     5.06364 |
+| Watch_REL_MAX_bullorange     | weekly_detour_15m_SLOPE__normal_orange       |          15 |           0.896298 |        0.670258 |          1.67425 |  6.29285 | 3.21823 |    15.7304 |   213.292 |    16.6104 |  2.64507 |   15.7304 |     5.03271 |
+| Watch_REL_MAX_bullorange     | weekly_detour_5m_B1_OR_SLOPE__normal_orange  |          15 |           0.896298 |        0.674573 |          1.64452 |  6.37122 | 3.24389 |    15.9647 |   203.09  |    17.7876 |  2.69771 |   15.9647 |     5.02549 |
+
+## Top weekly rows regardless of guard
+
+| candidate                    | core_policy                                  |   core_mult |   Daily_RelOff_All |   Weekly_RelOff |   Monthly_RelOff |    AvgR |      PF |   SQN_down |   MaxDD_R |   Calmar_R |   Sharpe |   Sortino |   Objective |
+|:-----------------------------|:---------------------------------------------|------------:|-------------------:|----------------:|-----------------:|--------:|--------:|-----------:|----------:|-----------:|---------:|----------:|------------:|
+| Candidate_B_REL_MAX_prevbull | weekly_detour_15m_B1_OR_SLOPE__normal_orange |          15 |           0.783202 |        0.689387 |          1.70327 | 5.48464 | 3.04668 |    15.2979 |   201.348 |    17.624  |  2.63804 |   15.2979 |     4.97484 |
+| Watch_REL_MAX_bullorange     | weekly_detour_15m_B1_OR_SLOPE__normal_orange |          15 |           0.896298 |        0.683956 |          1.69817 | 6.40957 | 3.25539 |    16.0826 |   201.348 |    18.0494 |  2.70687 |   16.0826 |     5.10849 |
+| Candidate_B_REL_MAX_prevbull | weekly_detour_30m_B1_OR_SLOPE__normal_orange |          15 |           0.783202 |        0.683058 |          1.68671 | 5.60323 | 3.09442 |    15.6365 |   200.92  |    18.0434 |  2.67516 |   15.6365 |     4.95938 |
+| Candidate_B_REL_MAX_prevbull | weekly_detour_60m_B1_OR_SLOPE__normal_orange |          15 |           0.783202 |        0.681872 |          1.5916  | 5.54062 | 3.06748 |    15.4585 |   200.92  |    17.8418 |  2.64681 |   15.4585 |     4.85241 |
+| Candidate_B_REL_MAX_prevbull | weekly_detour_5m_B1_OR_SLOPE__normal_orange  |          15 |           0.783202 |        0.680004 |          1.64963 | 5.45103 | 3.03582 |    15.1846 |   203.09  |    17.3657 |  2.62873 |   15.1846 |     4.89207 |
+| Watch_REL_MAX_bullorange     | weekly_detour_30m_B1_OR_SLOPE__normal_orange |          15 |           0.896298 |        0.677628 |          1.6816  | 6.5449  | 3.30715 |    16.4309 |   200.92  |    18.4698 |  2.74362 |   16.4309 |     5.09351 |
+| Watch_REL_MAX_bullorange     | weekly_detour_60m_B1_OR_SLOPE__normal_orange |          15 |           0.896298 |        0.676441 |          1.5865  | 6.47345 | 3.27776 |    16.2479 |   200.92  |    18.2682 |  2.7152  |   16.2479 |     4.98629 |
+| Candidate_B_REL_MAX_prevbull | weekly_detour_15m_SLOPE__normal_orange       |          15 |           0.783202 |        0.675689 |          1.67935 | 5.37669 | 3.01045 |    14.951  |   213.292 |    16.2088 |  2.57628 |   14.951  |     4.89933 |
+| Candidate_B_REL_MAX_prevbull | weekly_detour_15m_BLUEIGN__normal_orange     |          15 |           0.783202 |        0.675689 |          1.66853 | 5.3454  | 2.99253 |    14.8178 |   213.292 |    16.0643 |  2.55346 |   14.8178 |     4.88185 |
+| Watch_REL_MAX_bullorange     | weekly_detour_5m_B1_OR_SLOPE__normal_orange  |          15 |           0.896298 |        0.674573 |          1.64452 | 6.37122 | 3.24389 |    15.9647 |   203.09  |    17.7876 |  2.69771 |   15.9647 |     5.02549 |
+| Watch_REL_MAX_bullorange     | weekly_detour_15m_SLOPE__normal_orange       |          15 |           0.896298 |        0.670258 |          1.67425 | 6.29285 | 3.21823 |    15.7304 |   213.292 |    16.6104 |  2.64507 |   15.7304 |     5.03271 |
+| Watch_REL_MAX_bullorange     | weekly_detour_15m_BLUEIGN__normal_orange     |          15 |           0.896298 |        0.670258 |          1.66343 | 6.26036 | 3.19894 |    15.5936 |   213.292 |    16.466  |  2.62219 |   15.5936 |     5.01505 |
+| Candidate_B_REL_MAX_prevbull | weekly_detour_30m_SLOPE__normal_orange       |          15 |           0.783202 |        0.669914 |          1.66574 | 5.47251 | 3.05205 |    15.2262 |   212.377 |    16.5688 |  2.60575 |   15.2262 |     4.88504 |
+| Candidate_B_REL_MAX_prevbull | weekly_detour_30m_BLUEIGN__normal_orange     |          15 |           0.783202 |        0.669914 |          1.65328 | 5.43423 | 3.03136 |    15.0726 |   212.377 |    16.4017 |  2.5797  |   15.0726 |     4.8649  |
+| Candidate_B_REL_MAX_prevbull | weekly_detour_60m_BLUEIGN__normal_orange     |          15 |           0.783202 |        0.667772 |          1.56055 | 5.36845 | 3.00318 |    14.8885 |   212.954 |    16.1592 |  2.54999 |   14.8885 |     4.7576  |

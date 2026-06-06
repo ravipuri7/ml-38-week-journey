@@ -1,0 +1,4 @@
+order,ticker,file_path,size_bytes
+0,SYNTHA,/tmp/synthetic_parquet/SYNTHA.parquet,25808525
+1,SYNTHB,/tmp/synthetic_parquet/SYNTHB.parquet,25808416
+2,SYNTHC,/tmp/synthetic_parquet/SYNTHC.parquet,25810836

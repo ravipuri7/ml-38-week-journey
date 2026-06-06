@@ -1,0 +1,52 @@
+{
+  "packet_name": "gola_recursive_ml_reloff_final_packet",
+  "created_at": "2026-06-06T09:26:39.567958Z",
+  "final_candidate": {
+    "version_name": "Final Watch candidate + weekly detour 60m PDI20 core",
+    "daily_booster": "Watch = REL_MAX + shadow_bull_orange_5m",
+    "weekly_core": "weekly_detour_60m_PDI20__normal_orange",
+    "core_mult": 15,
+    "Daily Rel/Off": 0.896298,
+    "Weekly Rel/Off": 0.5647,
+    "Monthly Rel/Off": 2.328137,
+    "AvgR": 10.011592,
+    "PF": 3.778976,
+    "SQN_down": 18.969697,
+    "MaxDD_R": 291.585909,
+    "Calmar_R": 20.25763,
+    "Sharpe": 2.714225,
+    "Sortino": 18.969697
+  },
+  "weekly_improvement_candidate": {
+    "version_name": "Weekly-improvement candidate B + weekly detour 15m B1_OR_SLOPE core",
+    "daily_booster": "Candidate B = REL_MAX + shadow_orange_after_prev_bull_5m",
+    "weekly_core": "weekly_detour_15m_B1_OR_SLOPE__normal_orange",
+    "core_mult": 15,
+    "Daily Rel/Off": 0.783202,
+    "Weekly Rel/Off": 0.689387,
+    "Monthly Rel/Off": 1.703271,
+    "AvgR": 5.484635,
+    "PF": 3.046681,
+    "SQN_down": 15.297913,
+    "MaxDD_R": 201.348374,
+    "Calmar_R": 17.623976,
+    "Sharpe": 2.638038,
+    "Sortino": 15.297913
+  },
+  "objective": "maximize sized Rel/Off at daily, weekly, and monthly levels while keeping SQN_down high enough",
+  "guardrails": [
+    "no lookahead",
+    "daily booster unchanged while weekly detour is tested",
+    "do not damage daily/monthly metrics when improving weekly"
+  ],
+  "frozen_daily_candidates": {
+    "Candidate A": "REL_HOT + shadow_orange_after_prev_bull_5m",
+    "Candidate B": "REL_MAX + shadow_orange_after_prev_bull_5m",
+    "Watch": "REL_MAX + shadow_bull_orange_5m"
+  },
+  "source_outputs": [
+    "weekly_detour_intraday_shadow_normalonly_outputs",
+    "gola_core_booster_objective_v2_outputs",
+    "gola_recursive_ml_core_freeze_combined_outputs"
+  ]
+}
